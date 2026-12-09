@@ -70,6 +70,9 @@ input[type='email'], input[type='text'] {
   border: 2px solid #241f2b !important;
 }
 
+/* Wide logo: theme caps its width otherwise */
+[class*='logo'] img {max-width:80vw !important; width:auto !important; max-height:70px !important;}
+
 /* Respect people who turn off motion */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
