@@ -1,14 +1,20 @@
 """Post one pin per product per day to Tumblr (same images/texts as pins/*.json).
 Env: TUMBLR_CONSUMER_KEY, TUMBLR_CONSUMER_SECRET, TUMBLR_TOKEN, TUMBLR_TOKEN_SECRET, TUMBLR_BLOG.
-Usage: python tumblr.py [--dry-run] [--hour UTC_HOUR]. 10 posts a day: 5 runs (13,15,17,19,21 UTC) x 2 posts.
-Stateless rotation: post number k of the day-count goes to product k % P, pin (k // P) % len(pins)."""
+Usage: python tumblr.py [--dry-run] [--hour UTC_HOUR]. 2 posts a day per live product, spread over 5 runs (13,15,17,19,21 UTC).
+Stateless rotation: the day's posts k = 0..2P-1 go to product k % P, pin (2*day + k // P); run r posts the k with k % 5 == r."""
 import glob, json, os, re, sys
 from datetime import date
 
-PER_DAY, PER_RUN, FIRST_HOUR = 10, 2, 13
+PER_PRODUCT, RUNS, FIRST_HOUR = 2, 5, 13
 
-def build(d, k, P):
-    p = d["pins"][(k // P) % len(d["pins"])]
+def plan(prods, day, run):
+    """[(product, pin index)] for one run: every product gets PER_PRODUCT posts a day, next pins each day."""
+    P = len(prods)
+    return [(prods[k % P], (PER_PRODUCT * day + k // P) % len(prods[k % P]["pins"]))
+            for k in range(PER_PRODUCT * P) if k % RUNS == run]
+
+def build(d, i):
+    p = d["pins"][i]
     text = re.sub(r"\s*#\w+", "", p["description"]).strip()
     tags = re.findall(r"#(\w+)", p["description"]) + ["adhd planner", "printable planner"]
     cta = " Get it here: " + d["link"]
@@ -24,8 +30,8 @@ def build(d, k, P):
 if __name__ == "__main__":
     hour = int(sys.argv[sys.argv.index("--hour") + 1]) if "--hour" in sys.argv else FIRST_HOUR
     prods = [d for f in sorted(glob.glob("pins/*.json")) if (d := json.load(open(f, encoding="utf-8"))).get("link")]
-    base = (date.today() - date(2026, 1, 1)).days * PER_DAY + min(max(hour - FIRST_HOUR, 0) // 2, PER_DAY // PER_RUN - 1) * PER_RUN
-    posts = [build(prods[k % len(prods)], k, len(prods)) for k in range(base, base + PER_RUN)]
+    run = min(max(hour - FIRST_HOUR, 0) // 2, RUNS - 1)
+    posts = [build(d, i) for d, i in plan(prods, (date.today() - date(2026, 1, 1)).days, run)]
     if "--dry-run" in sys.argv:
         print(json.dumps(posts, indent=1)); sys.exit()
     from requests_oauthlib import OAuth1Session

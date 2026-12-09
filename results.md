@@ -149,3 +149,6 @@ Products #1-5 had no Payhip marketplace category or tags. Shared tags for all (b
 - #5 ADHD Work Planner: https://payhip.com/b/O4Z0b, $9.99 list, in the store-wide 30% sale = $6.99.
 Both now in the Tumblr rotation (link filled). Pinterest: pin-1 each at launch, then 2 a day each (scheduled tasks). Record views/clicks/sales on 2026-12-12 and 2026-12-16.
 Pinterest pin-1 posted 2026-12-09: #4 https://www.pinterest.com/pin/286611963784585116/, #5 https://www.pinterest.com/pin/286611963784585117/. Then 2 a day each: #4 at 10:17 + 17:17 New York (pins/adhd-goal-planner.json), #5 at 11:09 + 20:09 New York (pins/adhd-work-planner.json). Stats reminder 2026-12-12.
+
+## 2026-12-09: 2 pins + 2 Tumblr posts a day per product
+User rule. Pinterest already 2/day per product (5 scheduled tasks). Tumblr changed from "10 a day spread over products" to exactly 2 a day per live product (tumblr.py plan(), tested), still 5 runs a day. With 5 products: 10 pins + 10 Tumblr posts a day.

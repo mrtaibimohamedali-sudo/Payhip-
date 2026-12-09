@@ -46,3 +46,13 @@ if __name__ == "__main__":
     for n, f in list(globals().items()):
         if n.startswith("test_"):
             f(); print("ok", n)
+
+
+def test_tumblr_two_posts_per_product_per_day():
+    from collections import Counter
+    from tumblr import plan
+    prods = [{"n": n, "pins": list(range(14 - n))} for n in range(5)]
+    for day in (0, 1, 7):
+        posts = [(d["n"], i) for run in range(5) for d, i in plan(prods, day, run)]
+        assert Counter(n for n, _ in posts) == {n: 2 for n in range(5)}
+        assert len(set(posts)) == len(posts)  # two different pins per product

@@ -24,7 +24,9 @@ Rule (decided 2026-12-09): every next product must be better than the one before
 - Copy kit (decided 2026-12-09): for every new product, add it to `store/copy-kit.html` and republish the artifact https://claude.ai/artifact/1ks81AiYytudLF3poVx5aY (slug 061fdebf-bc4b-4415-b2f6-2a20622e6201). Each field has a Copy button; the description (Product tab) and the download page text (Contents tab, under the zip) copy formatted, to paste into Payhip's beta content editor as normal text. Never paste HTML into the editor's Code block: buyers would see raw code.
 - Each product folder keeps `description.html` (formatted description) next to `listing.md`.
 
-## Pinterest (decided 2026-12-09)
+## Pinterest + Tumblr (decided 2026-12-09)
+- Every product: 2 Pinterest pins a day AND 2 Tumblr posts a day.
+- Tumblr: `tumblr.py` (GitHub Action, 5 runs a day) gives every product with a link in `pins/*.json` 2 posts a day automatically. A new product joins once its link is filled.
 - Every product: 2 pins a day, from its own rotation file `pins/<product>.json` (one scheduled task per product, posting through Windsor).
 - Pin images: raw GitHub links to `main` (repo is public). Never mention a price or sale on a pin.
 
