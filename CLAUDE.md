@@ -16,6 +16,10 @@ Never plan a list of future products. Choose each next product only when it is t
 - Keep the sale honest: the list price must be a real price the product sells at when no sale runs, and the sale must end (put an end date on the Payhip coupon). A permanent "sale" from a price never charged counts as a fake discount under US FTC and EU rules.
 - Log every price and sale in `results.md`.
 
+## Pinterest (decided 2026-12-09)
+- Every product: 2 pins a day, from its own rotation file `pins/<product>.json` (one scheduled task per product, posting through Windsor).
+- Pin images: raw GitHub links to `main` (repo is public). Never mention a price or sale on a pin.
+
 ## Memory between chats
 - Every decision, rule or result the user tells you goes into this file (rules) or `results.md` (decisions, sales, stats) and gets committed, so the next chat knows it.
 - Work can sit on several branches. At the start, run `git fetch --all` and `git log --all --oneline -15` and merge in the newest work before doing anything.
