@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Windsor_ai__get_data",
+      "mcp__Windsor_ai__execute_action"
+    ]
+  }
+}
