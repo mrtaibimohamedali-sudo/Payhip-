@@ -116,3 +116,27 @@ User created a Tumblr account. Windsor has no Tumblr connector, so posting will 
 
 ## 2026-12-09: Tumblr = 10 posts a day
 Workflow runs 5 times a day (13,15,17,19,21 UTC), 2 posts each, rotating through all live products and their pins (10 distinct posts/day with 3 live products). Product #4 joins once its link is filled in pins/adhd-goal-planner.json. Watch for Tumblr spam flags; record clicks from Tumblr in 3-7 days.
+
+## 2026-12-09: Product #5 = ADHD Work Planner for Adults (undated workday system)
+Review of the last product (#4): built today, not launched yet (its pins link is still empty), so no views/clicks/sales. #2 and #3 get their first numbers on 2026-12-12.
+Evidence (fresh run today, 22 seeds: research/seeds-p005.txt -> research/2026-12-09-p005.csv; autocomplete + Google Trends US):
+| keyword | score | rising now | coming 6 wks vs yearly avg |
+|---|---|---|---|
+| adhd work planner | 90 | 3.25x | 5.45x |
+| habit tracker printable | 90 | 4.75x | 2.53x |
+| meal planner printable | 85.6 | 3.5x | 1.43x |
+| kids morning routine chart | 80 | 2.25x | 3.05x |
+| adhd chore chart for adults | 70 | 4.0x | no data |
+| adhd student planner | 70 | 2.0x | none |
+- Back-to-work January: "adhd work planner" has the highest score and a 5.45x January peak, and it is ADHD-specific (our niche), unlike habit tracker and meal planner.
+- Autocomplete gives the long tail to target: "adhd work planner for adults", "adhd daily work planner", "adhd work schedule template".
+- Etsy: ADHD work planners mostly $4-6, full executive-function planners $12.99. Nobody bundles re-entry cards, shutdown and guess-vs-real time.
+- Not picked: habit tracker printable (generic, Etsy floods it at $1-5, already a page in #1), meal planner (generic, weak peak), kids routine chart (new audience of parents, cheap $1.38-5.49 competition; keep as a later candidate), chore chart for adults (overlaps #2 cleaning).
+- Price: $9.99 list, in the store-wide 30% sale = $6.99.
+- Files: products/p005_work.py, products/out/p005/ (4 PDFs, zip, 6 listing images, 8 pins, listing.md), pins/adhd-work-planner.json (14 pins, link to fill after launch).
+
+What is better than #4 (rule: every product beats the last):
+- Research: 22 candidates (vs 18), autocomplete long tails used directly for SEO, and an Etsy price check for the top 2.
+- SEO: title has 3 exact autocomplete phrases (adhd work planner, for adults, daily work planner) plus task breakdown; keyword map now lists the autocomplete source for every phrase.
+- Content: 9 pages vs 8, with 3 tools no competitor bundles: re-entry cards, guess-vs-real time, end-of-day shutdown.
+- Pins: 14 pins vs 12, 8 made as pins, all on different long-tail phrases, 3 how-to / problem titles ("How to start a task you keep avoiding", "Interrupted at work again?", "Can't switch off after work?").
