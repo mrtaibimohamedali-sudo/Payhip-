@@ -19,6 +19,9 @@ from concurrent.futures import ThreadPoolExecutor
 BUYER_WORDS = ("printable", "template", "planner", "tracker", "checklist", "worksheet", "bundle",
                "editable", "canva", "svg", "png", "clipart", "kit", "journal", "workbook", "guide",
                "coloring", "invitation", "calendar", "sticker", "notion", "spreadsheet", "pdf", "digital")
+# searchers who won't pay, or aren't looking for a product
+NOT_BUYERS = ("free", "reddit", " app", "meaning", "how to", "what is", "near me", "amazon", "walmart",
+              "target", "dollar tree", "staples", "michaels", "hobby lobby", "costco", "ideas")
 UA = {"User-Agent": "Mozilla/5.0"}
 
 
@@ -46,24 +49,25 @@ def expand(seed, suggest=google_suggest):
 def trends(keywords):
     """{kw: (momentum_ratio, season_lift)} from Google Trends 5-year weekly data. Missing kw -> no data."""
     try:
-        from pytrends.request import TrendReq
+        from trendspy import Trends
     except ImportError:
-        print("  pytrends not installed: momentum/season neutral", file=sys.stderr)
+        print("  trendspy not installed: momentum/season neutral", file=sys.stderr)
         return {}
-    py, out = TrendReq(hl="en-US", tz=0, retries=2, backoff_factor=1), {}
+    tr, out = Trends(request_delay=4), {}
     for i in range(0, len(keywords), 5):  # Trends takes 5 terms per request
         batch = keywords[i:i + 5]
-        try:
-            py.build_payload(batch, timeframe="today 5-y", geo="US")
-            df = py.interest_over_time()
-        except Exception as e:
-            print(f"  trends failed for {batch}: {e} (Google rate limit: rerun later)", file=sys.stderr)
-            time.sleep(30)
+        for attempt in range(3):
+            try:
+                df = tr.interest_over_time(batch, timeframe="today 5-y", geo="US")
+                break
+            except Exception as e:
+                print(f"  trends failed for {batch}: {e}, retrying in 60s", file=sys.stderr)
+                time.sleep(60)
+        else:
             continue
         for kw in batch:
             if kw in df:
                 out[kw] = trend_signals(list(zip(df.index.date, df[kw].tolist())), date.today())
-        time.sleep(5)
     return out
 
 
@@ -71,7 +75,7 @@ def trend_signals(series, today):
     """series: [(date, interest)] weekly. Returns (momentum, season_lift); None where data is too thin."""
     vals = [v for _, v in series]
     recent, before = vals[-4:], vals[-16:-4]
-    momentum = statistics.mean(recent) / statistics.mean(before) if before and statistics.mean(before) else None
+    momentum = statistics.mean(recent) / max(statistics.mean(before), 1) if before else None  # max: rising from 0
     # season: same 6-week window in previous years vs those years' average
     lifts = []
     for back in range(1, 5):
@@ -123,7 +127,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("seeds", help="text file, one seed keyword per line")
     ap.add_argument("-o", "--out", default="niches.csv")
-    ap.add_argument("--top", type=int, default=30, help="keywords to check on Trends/Etsy (slow sources)")
+    ap.add_argument("--top", type=int, default=50, help="keywords to check on Trends/Etsy (slow sources)")
     ap.add_argument("--pinterest", action="store_true", help="add Pinterest growing searches as seeds")
     a = ap.parse_args()
 
@@ -137,16 +141,23 @@ def main():
         except Exception:
             return []
 
+    by_seed = {}
     related = {}  # candidate -> its own suggestions (reused later as SEO keywords)
     with ThreadPoolExecutor(6) as pool:  # 6 parallel lookups: ~6x faster, still gentle on Google
         for seed in seeds:
             print(f"expanding {seed!r}", file=sys.stderr)
-            new = [kw for kw in dict.fromkeys(expand(seed, suggest=safe_suggest)) if kw not in related]
+            by_seed[seed] = list(dict.fromkeys(expand(seed, suggest=safe_suggest)))
+            new = [kw for kw in by_seed[seed] if kw not in related]
             related.update(zip(new, pool.map(safe_suggest, new)))
 
-    def quick(kw):
-        return len(related[kw]) + 5 * any(w in kw.lower() for w in BUYER_WORDS)
-    shortlist = sorted(related, key=quick, reverse=True)[:a.top]
+    # Google lists suggestions most-popular first, so expand() order is a popularity rank.
+    # Take the best few per seed so one seed can't fill the whole shortlist.
+    per_seed = max(1, a.top // len(seeds))
+    shortlist = []
+    for seed in seeds:
+        picks = [kw for kw in by_seed[seed] if kw not in shortlist and len(related[kw]) >= 5
+                 and not any(n in f" {kw.lower()}" for n in NOT_BUYERS)]
+        shortlist += picks[:per_seed]
     tr = trends(shortlist)
 
     rows = []
