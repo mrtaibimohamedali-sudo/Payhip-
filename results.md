@@ -143,3 +143,8 @@ What is better than #4 (rule: every product beats the last):
 
 ## 2026-12-09: Marketplace category + tags added
 Products #1-5 had no Payhip marketplace category or tags. Shared tags for all (bulk editor): adhd planner, adhd printable, printable planner, undated planner, digital planner. Each product then gets its own tags (see chat / listing.md). New rule in CLAUDE.md.
+
+## Products #4 and #5 launched 2026-12-09
+- #4 ADHD Goal Planner: https://payhip.com/b/E1mRQ, $8.99 list, in the store-wide 30% sale = $6.29.
+- #5 ADHD Work Planner: https://payhip.com/b/O4Z0b, $9.99 list, in the store-wide 30% sale = $6.99.
+Both now in the Tumblr rotation (link filled). Pinterest: pin-1 each at launch, then 2 a day each (scheduled tasks). Record views/clicks/sales on 2026-12-12 and 2026-12-16.
