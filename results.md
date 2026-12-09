@@ -28,3 +28,6 @@ Evidence (research/2026-12-09-adhd-products.csv, Google Trends US, rechecked one
 - Supporting pages ride the other rising searches: brain dump, morning routine, weekly reset, habit tracker.
 - What buyers want (reviews): undated, fillable on iPad (GoodNotes), clear printing instructions, short.
 - Gap vs leaders: they sell 205-page planners; ours is one calm page a day.
+
+## Product #1 launched 2026-12-09
+https://payhip.com/b/WRrEd, $7. Record views/clicks/sales on 2026-12-12 and 2026-12-16.

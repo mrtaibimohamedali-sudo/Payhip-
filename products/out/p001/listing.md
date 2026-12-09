@@ -55,6 +55,8 @@ Buy → instant download → print at "Actual size" or import into your notes ap
 ---
 
 # Pinterest: 4 pins (all link to the product page)
+Link: https://payhip.com/b/WRrEd
+
 Board: **ADHD Planner Printables**. Post 1–2 per day, never more than 2 of this link in one day.
 
 ### Pin 1: `pin-1.png`
