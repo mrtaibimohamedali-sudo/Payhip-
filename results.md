@@ -85,5 +85,28 @@ Evidence (research/seeds-p003.txt; Google Trends US numbers from today's earlier
 https://payhip.com/b/bCAGT, $9.99 list, in the store-wide 30% sale = $6.99. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
 Pinterest (same board, via Windsor): pin-1 2026-12-09 https://www.pinterest.com/pin/286611963784583613/. Then 2 pins a day from pins/adhd-budget-planner.json (scheduled task, 14:41 + 23:41 New York).
 
+## 2026-12-09: Product #4 = ADHD Goal Planner & Vision Board (undated 90-day new year reset)
+Review of the last product (#3, launched today): no views/clicks/sales data yet (first check 2026-12-12). Its research leaned on old Trends numbers because Google returned 429.
+Evidence (fresh Google Trends US run today, one keyword at a time: research/2026-12-09-p004-trends.txt; autocomplete: research/2026-12-09-p004.csv):
+| keyword | rising now | coming 6 wks vs yearly avg |
+|---|---|---|
+| vision board printable | 1.15x | 19.3x (biggest January peak measured so far) |
+| goal planner | 1.04x | 2.3x |
+| adhd goal planner | rising from ~0 (small base) | too thin |
+| adhd morning routine | 2.1x | 6.7x |
+| adhd weekly planner | 2.9x | 3.9x |
+| adhd habit tracker | 6.3x (small base) | none |
+| adhd meal planner / chore chart | flat or falling | none |
+- Goal setting + vision board is THE January search (Pinterest's own January calendar lists Resolutions and Vision board). The ADHD angle makes it ours: one goal, not ten.
+- Etsy: ADHD goal workbooks with a vision board $4-8, 2027 ADHD goal planners on Design Bundles are 35-37 pages. Gap: short, one goal, plus a restart page (nobody has one) for the February drop-off.
+- Not picked: morning routine and weekly planner (both already a page in product #1), habit tracker (rising but no season, Etsy floods it at $1-5), meal planner and chore chart (flat).
+- Price: $8.99 list, in the store-wide 30% sale = $6.29.
+- Files: products/p004_goals.py, products/out/p004/ (4 PDFs, zip, 6 listing images, 6 pins, listing.md), pins/adhd-goal-planner.json (12 pins, link to fill after launch).
+
+What is better than #3 (rule: every product beats the last):
+- Research: fresh Trends numbers for all 18 candidates, run one keyword at a time (trendspy installed), instead of reused numbers.
+- SEO: title carries 2 search phrases (ADHD goal planner, 90 day goal tracker) plus vision board printable; the description's first 2 lines repeat 3 exact phrases; a keyword map in listing.md shows where each phrase sits.
+- Content: 8 pages vs 7, including a restart page and a 3-month review, built for the February drop-off.
+- Pins: 12 pins vs 10, each pin targets its own phrase (goal planner, vision board, 90 day tracker, pick one goal, restart, weekly goal planner), including 2 how-to style titles.
 ## 2026-12-09: Second traffic channel = Tumblr
 User created a Tumblr account. Windsor has no Tumblr connector, so posting will go through Tumblr's own API (v2) with a small script, using Tumblr's built-in queue. Blog setup and API app pending.
