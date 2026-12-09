@@ -26,6 +26,11 @@ Rule (decided 2026-12-09): every next product must be better than the one before
 
 ## Pinterest + Tumblr (decided 2026-12-09)
 - Every product: 2 Pinterest pins a day AND 2 Tumblr posts a day.
+- Applies to every future product too. Launch checklist when the user sends the Payhip link:
+  1. Put the link in `pins/<product>.json`, push to main (Tumblr picks it up by itself).
+  2. Post pin 1 now (Windsor, pinterest_organic, create_pin).
+  3. Create the product's scheduled task (2 pins a day) with the same prompt as the existing ones (e.g. "Pinterest: ADHD work planner pins (2/day)"): read the file from `main`, pin number = ((2*d + slot) mod N) + 1, double check counts ONLY this product's pin titles in the last 5 hours. Pick two New York times not used by another product.
+  4. Create a stats reminder 3 days later, log links, pin 1 and times in `results.md`.
 - Tumblr: `tumblr.py` (GitHub Action, 5 runs a day) gives every product with a link in `pins/*.json` 2 posts a day automatically. A new product joins once its link is filled.
 - Every product: 2 pins a day, from its own rotation file `pins/<product>.json` (one scheduled task per product, posting through Windsor).
 - Pin images: raw GitHub links to `main` (repo is public). Never mention a price or sale on a pin.
