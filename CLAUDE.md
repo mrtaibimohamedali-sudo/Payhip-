@@ -21,6 +21,8 @@ Rule (decided 2026-12-09): every next product must be better than the one before
 ## Payhip listing
 - Payhip has no image alt text and no meta description fields: leave them out of listings.
 - Every listing gets a marketplace category and marketplace tags (shared store tags + product tags). Put them in `listing.md`. (Decided 2026-12-09: products #1-5 had none.)
+- Copy kit (decided 2026-12-09): for every new product, add it to `store/copy-kit.html` and republish the artifact https://claude.ai/artifact/1ks81AiYytudLF3poVx5aY (slug 061fdebf-bc4b-4415-b2f6-2a20622e6201). Each field has a Copy button; the description (Product tab) and the download page text (Contents tab, under the zip) copy formatted, to paste into Payhip's beta content editor as normal text. Never paste HTML into the editor's Code block: buyers would see raw code.
+- Each product folder keeps `description.html` (formatted description) next to `listing.md`.
 
 ## Pinterest (decided 2026-12-09)
 - Every product: 2 pins a day, from its own rotation file `pins/<product>.json` (one scheduled task per product, posting through Windsor).
