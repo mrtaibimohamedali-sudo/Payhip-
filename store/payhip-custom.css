@@ -71,7 +71,8 @@ input[type='email'], input[type='text'] {
 }
 
 /* Wide logo: theme caps its width otherwise */
-[class*='logo'] img {max-width:80vw !important; width:auto !important; max-height:52px !important;}
+[class*='logo'] img {max-width:65vw !important; width:auto !important; max-height:44px !important;}
+@media (max-width:600px) {[class*='logo'] img {max-height:34px !important;}}
 
 /* Respect people who turn off motion */
 @media (prefers-reduced-motion: reduce) {
