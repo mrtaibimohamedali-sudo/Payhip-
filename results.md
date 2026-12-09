@@ -55,3 +55,7 @@ Product #1 now $9.99 list, on sale at 30% off = $6.99. Product #2 launches the s
 The user clarified: no fixed $9.99 / 30% for everything. Each product gets its own price and sale %.
 - Product #1: $9.99 list, 30% off = $6.99.
 - Product #2: $7.99 list, 25% off = $5.99 until 2027-01-31.
+
+## 2026-12-09: One sale % for all products
+User: same sale % on every product, so one sale can cover all products and be restarted when it ends.
+- Store-wide sale: 30% off everything. Product #1 $9.99 → $6.99, product #2 $7.99 → $5.59.

@@ -12,7 +12,7 @@ Never plan a list of future products. Choose each next product only when it is t
 
 ## Pricing rules (decided 2026-12-09)
 - Each product gets its own price: pick it from competitor prices (Etsy/Payhip) and how much is inside. No fixed store price.
-- Each product also gets a launch sale %, picked per product (20-35% is the usual range). Use round sale prices ($5.99, $6.99).
+- One store-wide sale: 30% off ALL products, as one Payhip coupon/sale covering every product, with an end date. When it ends, start a new one for all products. New products get added to the running sale.
 - Keep the sale honest: the list price must be a real price the product sells at when no sale runs, and the sale must end (put an end date on the Payhip coupon). A permanent "sale" from a price never charged counts as a fake discount under US FTC and EU rules.
 - Log every price and sale in `results.md`.
 

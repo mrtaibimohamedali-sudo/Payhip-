@@ -4,7 +4,7 @@
 ADHD Cleaning Checklist & Schedule Printable | Room by Room, GoodNotes
 
 ## Price
-$7.99 list price, launch sale 25% off = $5.99 until 2027-01-31. Why: single ADHD cleaning checklists sell for $2-5 on Etsy and bundles for $7-15; this 6-page kit is smaller than product #1 (planner, $9.99 list), so it sits just under it.
+$7.99 list price, in the store-wide 30% sale = $5.59. Why $7.99: single ADHD cleaning checklists sell for $2-5 on Etsy and bundles for $7-15; this 6-page kit is smaller than product #1 ($9.99), so it sits just under it.
 
 ## File
 Upload `ADHD-Cleaning-Checklist-Scattered-to-Sorted.zip` (4 PDFs: Letter + A4, Color + Low-Ink).
