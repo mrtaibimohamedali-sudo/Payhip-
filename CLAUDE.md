@@ -22,4 +22,5 @@ Never plan a list of future products. Choose each next product only when it is t
 
 ## Memory between chats
 - Every decision, rule or result the user tells you goes into this file (rules) or `results.md` (decisions, sales, stats) and gets committed, so the next chat knows it.
+- Git (user approved 2026-12-09): push finished work straight to `main` (fast-forward, no force-push), so pin image links work without the user merging. Also keep the session branch pushed.
 - Work can sit on several branches. At the start, run `git fetch --all` and `git log --all --oneline -15` and merge in the newest work before doing anything.
