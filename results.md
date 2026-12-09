@@ -152,3 +152,4 @@ Pinterest pin-1 posted 2026-12-09: #4 https://www.pinterest.com/pin/286611963784
 
 ## 2026-12-09: 2 pins + 2 Tumblr posts a day per product
 User rule. Pinterest already 2/day per product (5 scheduled tasks). Tumblr changed from "10 a day spread over products" to exactly 2 a day per live product (tumblr.py plan(), tested), still 5 runs a day. With 5 products: 10 pins + 10 Tumblr posts a day.
+Product #1 pin task recreated 2026-12-09 (same times 8:47 + 19:47 New York, same pin order), now reads main and only counts its own pins in the 5-hour double check.
