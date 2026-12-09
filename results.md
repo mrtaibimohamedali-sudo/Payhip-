@@ -110,3 +110,6 @@ What is better than #3 (rule: every product beats the last):
 - Pins: 12 pins vs 10, each pin targets its own phrase (goal planner, vision board, 90 day tracker, pick one goal, restart, weekly goal planner), including 2 how-to style titles.
 ## 2026-12-09: Second traffic channel = Tumblr
 User created a Tumblr account. Windsor has no Tumblr connector, so posting will go through Tumblr's own API (v2) with a small script, using Tumblr's built-in queue. Blog setup and API app pending.
+
+## 2026-12-09: Tumblr poster built
+`tumblr.py` + `.github/workflows/tumblr.yml`: daily GitHub Action posts 1 pin per live product (image, title, text, Payhip link, tags) from `pins/*.json`. Needs 5 GitHub secrets: TUMBLR_CONSUMER_KEY, TUMBLR_CONSUMER_SECRET, TUMBLR_TOKEN, TUMBLR_TOKEN_SECRET, TUMBLR_BLOG. The first token was shown in chat and must be revoked and replaced.
