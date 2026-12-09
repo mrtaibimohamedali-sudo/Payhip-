@@ -50,13 +50,20 @@ def variants(p):
                "Keywords": ", ".join(kws[:10])}
 
 
-def schedule(pins, accounts, per_day, start):
-    """Round-robin pins over accounts; each account posts at most per_day pins a day."""
+def schedule(pins, accounts, per_day, start, per_link=2):
+    """Round-robin pins over accounts; each account posts at most per_day pins a day and at most
+    per_link pins of the same product link a day (same URL many times a day gets flagged as spam)."""
     plan = {a: [] for a in accounts}
+    used = {}  # (account, day) -> [links posted that day]
     for pin, acc in zip(pins, itertools.cycle(accounts)):
-        n = len(plan[acc])
-        day = start + timedelta(days=n // per_day)
-        plan[acc].append({**pin, "Publish date": f"{day.isoformat()}T{TIMES[n % per_day % len(TIMES)]}"})
+        day = 0
+        while len(used.get((acc, day), [])) >= per_day or used.get((acc, day), []).count(pin["Link"]) >= per_link:
+            day += 1
+        slot = used.setdefault((acc, day), [])
+        slot.append(pin["Link"])
+        plan[acc].append({**pin, "Publish date": f"{(start + timedelta(days=day)).isoformat()}T{TIMES[(len(slot) - 1) % len(TIMES)]}"})
+    for rows in plan.values():
+        rows.sort(key=lambda r: r["Publish date"])
     return plan
 
 
@@ -65,12 +72,13 @@ def main():
     ap.add_argument("products")
     ap.add_argument("--accounts", required=True, help="comma-separated account names")
     ap.add_argument("--per-day", type=int, default=5)
+    ap.add_argument("--per-link", type=int, default=2, help="max pins of one product per account per day")
     ap.add_argument("--start", default=(date.today() + timedelta(days=1)).isoformat())
     a = ap.parse_args()
 
     with open(a.products, encoding="utf-8") as f:
         pins = [v for p in csv.DictReader(f) for v in variants(p)]
-    plan = schedule(pins, a.accounts.split(","), a.per_day, datetime.strptime(a.start, "%Y-%m-%d").date())
+    plan = schedule(pins, a.accounts.split(","), a.per_day, datetime.strptime(a.start, "%Y-%m-%d").date(), a.per_link)
     for acc, rows in plan.items():
         for part in range(0, max(len(rows), 1), ROWS_MAX):
             name = f"pins_{acc}.csv" if part == 0 else f"pins_{acc}_{part // ROWS_MAX + 1}.csv"

@@ -38,6 +38,8 @@ def test_pins_limits_unique_and_schedule():
     plan = pins.schedule(vs, ["a", "b"], per_day=2, start=date(2027, 1, 2))
     assert [len(plan["a"]), len(plan["b"])] == [3, 2]
     assert plan["a"][2]["Publish date"].startswith("2027-01-03")  # 3rd pin rolls to day 2
+    solo = pins.schedule(vs, ["a"], per_day=5, start=date(2027, 1, 2), per_link=2)["a"]
+    assert [r["Publish date"][:10] for r in solo] == ["2027-01-02"] * 2 + ["2027-01-03"] * 2 + ["2027-01-04"]
 
 
 if __name__ == "__main__":
