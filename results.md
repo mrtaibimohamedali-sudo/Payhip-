@@ -59,3 +59,7 @@ The user clarified: no fixed $9.99 / 30% for everything. Each product gets its o
 ## 2026-12-09: One sale % for all products
 User: same sale % on every product, so one sale can cover all products and be restarted when it ends.
 - Store-wide sale: 30% off everything. Product #1 $9.99 → $6.99, product #2 $7.99 → $5.59.
+
+## Product #2 launched 2026-12-09
+https://payhip.com/b/FH7ax, $7.99 list, in the 30% sale = $5.59 (sale ends ~2026-12-15). Record views/clicks/sales on 2026-12-12 and 2026-12-16.
+Pinterest (same board, via Windsor): pin-1 2026-12-09 https://www.pinterest.com/pin/286611963784582370/, pins 2-4 scheduled one per day (Dec 10-12, 13:17 New York).
