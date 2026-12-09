@@ -140,3 +140,6 @@ What is better than #4 (rule: every product beats the last):
 - SEO: title has 3 exact autocomplete phrases (adhd work planner, for adults, daily work planner) plus task breakdown; keyword map now lists the autocomplete source for every phrase.
 - Content: 9 pages vs 8, with 3 tools no competitor bundles: re-entry cards, guess-vs-real time, end-of-day shutdown.
 - Pins: 14 pins vs 12, 8 made as pins, all on different long-tail phrases, 3 how-to / problem titles ("How to start a task you keep avoiding", "Interrupted at work again?", "Can't switch off after work?").
+
+## 2026-12-09: Marketplace category + tags added
+Products #1-5 had no Payhip marketplace category or tags. Shared tags for all (bulk editor): adhd planner, adhd printable, printable planner, undated planner, digital planner. Each product then gets its own tags (see chat / listing.md). New rule in CLAUDE.md.

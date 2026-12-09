@@ -20,6 +20,7 @@ Rule (decided 2026-12-09): every next product must be better than the one before
 
 ## Payhip listing
 - Payhip has no image alt text and no meta description fields: leave them out of listings.
+- Every listing gets a marketplace category and marketplace tags (shared store tags + product tags). Put them in `listing.md`. (Decided 2026-12-09: products #1-5 had none.)
 
 ## Pinterest (decided 2026-12-09)
 - Every product: 2 pins a day, from its own rotation file `pins/<product>.json` (one scheduled task per product, posting through Windsor).
