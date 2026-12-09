@@ -113,3 +113,6 @@ User created a Tumblr account. Windsor has no Tumblr connector, so posting will 
 
 ## 2026-12-09: Tumblr poster built
 `tumblr.py` + `.github/workflows/tumblr.yml`: daily GitHub Action posts 1 pin per live product (image, title, text, Payhip link, tags) from `pins/*.json`. Needs 5 GitHub secrets: TUMBLR_CONSUMER_KEY, TUMBLR_CONSUMER_SECRET, TUMBLR_TOKEN, TUMBLR_TOKEN_SECRET, TUMBLR_BLOG. The first token was shown in chat and must be revoked and replaced.
+
+## 2026-12-09: Tumblr = 10 posts a day
+Workflow runs 5 times a day (13,15,17,19,21 UTC), 2 posts each, rotating through all live products and their pins (10 distinct posts/day with 3 live products). Product #4 joins once its link is filled in pins/adhd-goal-planner.json. Watch for Tumblr spam flags; record clicks from Tumblr in 3-7 days.

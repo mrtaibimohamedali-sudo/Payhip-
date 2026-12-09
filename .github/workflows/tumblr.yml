@@ -1,13 +1,13 @@
-name: Tumblr daily posts
+name: Tumblr posts (10 a day)
 on:
-  schedule: [{cron: "17 15 * * *"}]
+  schedule: [{cron: "7 13,15,17,19,21 * * *"}]
   workflow_dispatch:
 jobs:
   post:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install requests_oauthlib && python tumblr.py
+      - run: pip install requests_oauthlib && python tumblr.py --hour $(date -u +%H)
         env:
           TUMBLR_CONSUMER_KEY: ${{ secrets.TUMBLR_CONSUMER_KEY }}
           TUMBLR_CONSUMER_SECRET: ${{ secrets.TUMBLR_CONSUMER_SECRET }}
