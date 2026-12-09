@@ -14,3 +14,17 @@ Evidence (research/2026-12-09-niches.csv, Google Trends US, checked one keyword 
 - Competition: crowded at the top (one shop sells the same 205-page planner in many colors). Our angle: short, low-overwhelm, one-page-a-day tools, the opposite of 205 pages.
 - Timing: the January "new year, new me" peak starts now. Launch the first product within ~7 days.
 - Rule: no medical claims. Say "ADHD-friendly" / "designed for busy brains", never "treats" or "cures".
+
+## 2026-12-09: Product #1 = The One-Page ADHD Daily Planner (undated, printable + iPad)
+Evidence (research/2026-12-09-adhd-products.csv, Google Trends US, rechecked one keyword at a time):
+| keyword | rising now | coming 6 wks vs yearly avg |
+|---|---|---|
+| adhd daily planner | 3.1x | 12.4x (strongest January peak of all) |
+| adhd morning routine | 2.1x | 6.7x |
+| adhd weekly planner | 2.3x | 3.9x |
+| adhd brain dump | 6.5x | n/a |
+| adhd cleaning checklist | 20x (small base) | 2.0x |
+- Daily planner has the biggest peak starting right now and matches the store promise ("one page a day").
+- Supporting pages ride the other rising searches: brain dump, morning routine, weekly reset, habit tracker.
+- What buyers want (reviews): undated, fillable on iPad (GoodNotes), clear printing instructions, short.
+- Gap vs leaders: they sell 205-page planners; ours is one calm page a day.
