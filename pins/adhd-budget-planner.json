@@ -1,0 +1,91 @@
+{
+  "product": "ADHD Budget Planner & Debt Payoff Tracker Printable",
+  "link": "TODO: paste the Payhip product link after launch",
+  "board_id": "286612032475065206",
+  "account": "scatteredtosortedshop",
+  "note": "Post 2 pins a day, in order. After the last one, start again at 1. Never mention a sale or a price: pins stay up long after a sale ends.",
+  "images": {
+    "pin-1": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/pin-1.png",
+    "pin-2": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/pin-2.png",
+    "pin-3": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/pin-3.png",
+    "pin-4": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/pin-4.png",
+    "1-cover": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/1-cover.png",
+    "2-debt": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/2-debt.png",
+    "3-ipad": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/3-ipad.png",
+    "4-pause": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/4-pause.png",
+    "5-inside": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/5-inside.png",
+    "6-formats": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p003/images/6-formats.png"
+  },
+  "pins": [
+    {
+      "n": 1,
+      "image": "pin-1",
+      "title": "ADHD Budget Planner Printable – Four Buckets, One Number Each",
+      "description": "A budget for brains that hate spreadsheets. Four buckets: bills, everyday, fun, future. One number each, once a month. Plus a bill tracker, debt payoff tracker and no-spend month. Undated, print or GoodNotes. #adhdbudget #budgetplanner #adhd #moneytips #printables",
+      "alt": "ADHD monthly budget planner printable on a clipboard with four money buckets"
+    },
+    {
+      "n": 2,
+      "image": "pin-2",
+      "title": "Debt Payoff Tracker Printable – Color One Block Every 10% Paid",
+      "description": "Watch your debt shrink. Five debts, ten blocks each: color one every time a balance drops 10%. Snowball or avalanche, your choice. Part of an undated ADHD budget planner. Instant PDF download. #debtpayoff #debtfreejourney #debtsnowball #adhdmoney #printables",
+      "alt": "Debt payoff tracker printable with color-in progress blocks on a fridge"
+    },
+    {
+      "n": 3,
+      "image": "pin-3",
+      "title": "No Spend Month Tracker – Tick Each Day, Count What You Kept",
+      "description": "Trying a no-spend January? Tick every day you buy nothing extra, list what's still allowed, and write down the money you kept. ADHD-friendly, undated, print or iPad. #nospendchallenge #nospendjanuary #savingmoney #adhd #budgeting",
+      "alt": "No-spend month tracker printable on a desk mat with washi tape and a pen"
+    },
+    {
+      "n": 4,
+      "image": "pin-4",
+      "title": "Stop Impulse Spending – The 48-Hour List for ADHD Brains",
+      "description": "Want it? Write it down. Still want it in 2 days? Then decide. The 48-hour list plus a subscription check (keep or cut). Part of a low-overwhelm ADHD budget planner printable. #impulsespending #adhdmoney #adhdtips #frugalliving #budgettips",
+      "alt": "48-hour impulse buy list and subscription tracker printable with a hand writing"
+    },
+    {
+      "n": 5,
+      "image": "1-cover",
+      "title": "Simple Monthly Budget Template for ADHD Adults – No Spreadsheets",
+      "description": "Plan your month in four numbers: bills, everyday, fun and future. Track planned, spent and left, then a payday plan to move money first. Undated printable, Letter + A4, color and low-ink. #monthlybudget #budgettemplate #adhdbudget #moneymanagement #adhd",
+      "alt": "Simple monthly budget template printable on a clipboard"
+    },
+    {
+      "n": 6,
+      "image": "2-debt",
+      "title": "Debt Snowball Tracker Printable – Five Debts, One Page",
+      "description": "List up to five debts, pay the minimum on all but one, and color a block each time a balance drops 10%. Pick a celebration for debt #1. ADHD-friendly debt payoff printable. #debtsnowball #debtpayofftracker #debtfree #budgetplanner #adhd",
+      "alt": "Debt snowball payoff tracker printable held on a fridge with a magnet"
+    },
+    {
+      "n": 7,
+      "image": "3-ipad",
+      "title": "Bill Tracker Printable – One Tick Per Bill Per Month (GoodNotes)",
+      "description": "Never miss a bill again: one tick per bill per month, 15 bills × 12 months, plus an autopay list. Works printed or on iPad in GoodNotes and Notability. Undated ADHD budget planner. #billtracker #billorganizer #goodnotes #digitalplanner #adhdbudget",
+      "alt": "Bill tracker printable on an iPad for GoodNotes"
+    },
+    {
+      "n": 8,
+      "image": "4-pause",
+      "title": "Subscription Tracker + Impulse Buy Wait List Printable",
+      "description": "Find the subscriptions you forgot about and decide: keep or cut. Then pause impulse buys for 48 hours. Two calm money pages from an undated ADHD budget planner. Instant download. #subscriptiontracker #impulsebuying #savemoney #adhd #budgetingtips",
+      "alt": "Subscription tracker and impulse buy list printable with a pen"
+    },
+    {
+      "n": 9,
+      "image": "5-inside",
+      "title": "ADHD Budget Planner – 7 Calm Pages (Money Map, Bills, Debt, No-Spend)",
+      "description": "Everything inside: monthly money map, bill tracker, debt payoff tracker, no-spend month, 48-hour list and a 10-minute weekly money check-in. Short on purpose. Undated, print or iPad. #adhdplanner #budgetplanner #financeplanner #adhd #printables",
+      "alt": "The pages inside the ADHD budget planner printable"
+    },
+    {
+      "n": 10,
+      "image": "6-formats",
+      "title": "Weekly Money Check-In Printable – 10 Minutes, Once a Week",
+      "description": "Look at your balance, tick bills, update your buckets, move a little to savings. Six steps, five weeks, and a money win box. Part of an ADHD budget planner, color and low-ink. #moneycheckin #budgetroutine #adhdmoney #financialgoals #adhd",
+      "alt": "ADHD budget planner printable in color and low-ink versions for print or iPad"
+    }
+  ]
+}

@@ -63,3 +63,20 @@ User: same sale % on every product, so one sale can cover all products and be re
 ## Product #2 launched 2026-12-09
 https://payhip.com/b/FH7ax, $7.99 list, in the 30% sale = $5.59 (sale ends ~2026-12-15). Record views/clicks/sales on 2026-12-12 and 2026-12-16.
 Pinterest (same board, via Windsor): pin-1 2026-12-09 https://www.pinterest.com/pin/286611963784582370/. Then 2 pins a day from pins/adhd-cleaning-checklist.json (scheduled task, 12:23 + 21:23 New York).
+
+## 2026-12-09: Product #3 = ADHD Budget Planner & Debt Payoff Tracker (undated money reset kit)
+Evidence (research/seeds-p003.txt; Google Trends US numbers from today's earlier runs, research/2026-12-09-p002.csv and 2026-12-09-niches.csv. A fresh Trends rerun was blocked by Google rate limits, 429):
+| keyword | rising now | coming 6 wks vs yearly avg |
+|---|---|---|
+| debt payoff tracker | 2.5x | 5.7-5.9x (measured in 2 runs) |
+| adhd budget planner | 1.75-2.8x | no data |
+| adhd weekly planner | 2.1x | 3.9x |
+| adhd brain dump | 5.5x | no data |
+| adhd habit tracker | 2.0-4.3x | no data |
+| adhd meal planner | flat | flat |
+- January money reset: Google searches for "No Spend January" hit a record high (Sherwood News); 53% of US adults have a 2026 budget vs 46% in 2025 (YouGov).
+- The ADHD angle lifts the price: ADHD budget planners on Etsy run $1.50-13.49, many listed at $12.99. Generic debt trackers sell for $1.50-6, so this kit combines debt payoff with an ADHD budget planner.
+- Gap: leaders are long (27-page, 170-page systems) or spreadsheets. Ours is 7 calm pages: four buckets, tick-only bill tracker, color-in debt bars.
+- Not picked: weekly planner and brain dump (overlap product #1), habit tracker (no seasonal peak), meal planner (flat, $2-6 prices).
+- Price: $9.99 list, in the store-wide 30% sale = $6.99.
+- Files: products/p003_money.py, products/out/p003/ (4 PDFs, zip, 6 listing images, 4 pins, listing.md), pins/adhd-budget-planner.json (10 pins, link to fill after launch).
