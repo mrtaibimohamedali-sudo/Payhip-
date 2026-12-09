@@ -30,7 +30,7 @@ Evidence (research/2026-12-09-adhd-products.csv, Google Trends US, rechecked one
 - Gap vs leaders: they sell 205-page planners; ours is one calm page a day.
 
 ## Product #1 launched 2026-12-09
-https://payhip.com/b/WRrEd, $7. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
+https://payhip.com/b/WRrEd, launched at $7. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
 Pinterest (scatteredtosortedshop, board 286612032475065206 "ADHD Planner Printables", posted via Windsor): pin-1 2026-12-09, pins 2-4 scheduled one per day.
 
 ## 2026-12-09: Product #2 = ADHD Cleaning Checklist & Schedule (undated home reset kit)
@@ -47,3 +47,6 @@ Evidence (research/2026-12-09-p002.csv, Google Trends US, rechecked one keyword 
 - Etsy: single ADHD cleaning checklists $2-5, bundles $7-15. Many are long workbooks (33 pages, 380 cards); ours is 6 calm pages.
 - Not picked: debt payoff (not ADHD-specific, generic $1.50-6 prices), weekly planner (overlaps product #1's weekly reset), budget planner (no seasonal data).
 - Fits the store: same promise as #1 (short, low overwhelm), different need, so it cross-sells.
+
+## 2026-12-09: New pricing for all products
+Product #1 now $9.99 list, on sale at 30% off = $6.99. Product #2 launches the same way. Rule kept in CLAUDE.md.
