@@ -31,3 +31,4 @@ Evidence (research/2026-12-09-adhd-products.csv, Google Trends US, rechecked one
 
 ## Product #1 launched 2026-12-09
 https://payhip.com/b/WRrEd, $7. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
+Pinterest (scatteredtosortedshop, board 286612032475065206 "ADHD Planner Printables", posted via Windsor): pin-1 2026-12-09, pins 2-4 scheduled one per day.
