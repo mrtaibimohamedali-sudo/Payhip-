@@ -10,7 +10,7 @@ $7 (low enough to buy without thinking, still reads as a real product). After th
 Upload `ADHD-Daily-Planner-Scattered-to-Sorted.zip` (4 PDFs: Letter + A4, Color + Low-Ink).
 
 ## Images (this order; the first one is the thumbnail)
-1-cover, 3-daily, 2-inside, 5-routines, 4-formats
+1-cover, 2-daily, 3-ipad, 4-routines, 5-inside, 6-formats
 
 ## Description (paste as is)
 
@@ -45,11 +45,12 @@ Buy → instant download → print at "Actual size" or import into your notes ap
 - **URL slug:** adhd-daily-planner-printable
 
 ## Image alt texts (if Payhip asks)
-1. ADHD daily planner printable page with top 3 tasks and brain dump
-2. Close-up of the undated ADHD daily planner for adults
-3. The 5 pages inside the ADHD planner printable bundle
-4. ADHD morning routine checklist and evening routine tracker
-5. ADHD planner in color and low-ink versions for print or GoodNotes
+1. ADHD daily planner printable on a clipboard with top 3 tasks and brain dump
+2. Hand writing in the undated ADHD daily planner for adults
+3. ADHD planner PDF on an iPad for GoodNotes and Notability
+4. ADHD morning routine checklist and evening routine tracker on a fridge
+5. The 5 pages inside the ADHD planner printable bundle
+6. ADHD planner in color and low-ink versions for print or iPad
 
 ---
 

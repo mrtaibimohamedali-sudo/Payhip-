@@ -4,6 +4,7 @@ Text on images matters: Pinterest reads it (OCR), so each pin carries a search k
     make_all(pdf, outdir, title="ADHD Daily Planner", pins=[("ADHD Daily Planner", "Printable · undated"), ...])
 """
 import subprocess, tempfile
+import numpy as np
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -108,4 +109,64 @@ def pin(pg, keyword, sub, bg, size=(1000, 1500), angle=0):
     im.paste(sheet, ((size[0] - sheet.width) // 2, y + 20), sheet)
     d.rounded_rectangle((0, size[1] - 110, size[0], size[1]), 0, fill=MOSS)
     d.text((size[0] // 2, size[1] - 55), "Instant download  ·  Scattered to Sorted", font=font(32, 600), fill="#ffffff", anchor="mm")
+    return im
+
+
+# --- Real-photo mockups: put a real page onto the blank paper in a generated scene ---
+SCENES = Path(__file__).parent / "scenes"
+# Paper corners (TL, TR, BR, BL) measured on each scene image.
+QUADS = {
+    "clipboard": [(470, 103), (1068, 101), (1100, 924), (441, 927)],
+    "ipad": [(466, 123), (1069, 122), (1088, 892), (452, 895)],
+    "pin-desk": [(240, 563), (793, 564), (805, 1364), (228, 1365)],
+    "fridge": [(523, 114), (1059, 114), (1061, 873), (523, 873)],
+    "hand": [(480, 111), (1061, 107), (1100, 911), (458, 915)],
+}
+
+
+def _coeffs(dst, src):
+    """Perspective coefficients mapping scene points (dst) back to page points (src), for Image.transform."""
+    rows, rhs = [], []
+    for (x, y), (u, v) in zip(dst, src):
+        rows += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]
+        rhs += [u, v]
+    return np.linalg.solve(np.array(rows, float), np.array(rhs, float))
+
+
+def place(scene, pg):
+    """Scene photo with the page warped onto its paper. Keeps the photo's light and shadows,
+    and anything lying on the paper (hand, pen, magnet) stays on top."""
+    im = Image.open(SCENES / f"{scene}.png").convert("RGB")
+    quad, (w, h) = QUADS[scene], pg.size
+    warped = pg.convert("RGB").transform(im.size, Image.PERSPECTIVE,
+                                         tuple(_coeffs(quad, [(0, 0), (w, 0), (w, h), (0, h)])), Image.BICUBIC)
+    inside = Image.new("L", im.size, 0)
+    ImageDraw.Draw(inside).polygon(quad, fill=255)
+    a = np.asarray(im).astype(float)
+    sat = a.max(2) - a.min(2)
+    light = np.clip(a.max(2, keepdims=True) / np.percentile(a.max(2)[np.asarray(inside) > 0], 95), 0, 1)
+    out = np.asarray(warped).astype(float) * light  # multiply by the paper's own shading
+    paper = (np.asarray(inside) > 0) & (sat < 28)  # colorful pixels on the paper = objects on top
+    mask = Image.fromarray((paper * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+    return Image.composite(Image.fromarray(out.clip(0, 255).astype(np.uint8)), im, mask)
+
+
+def scene_card(scene, pg, title, sub, bg=CREAM, size=(1000, 1250), footer=None):
+    """Title band on top, real-photo mockup below, cropped around the paper."""
+    im = Image.new("RGB", size, bg)
+    d = ImageDraw.Draw(im)
+    y = text_block(d, (60, 56), [(title, 66 if size[1] < 1400 else 80, 700, INK), (sub, 34, 500, MOSS)], size[0] - 120) + 10
+    bottom = size[1] - (100 if footer else 0)
+    photo = place(scene, pg)
+    q = QUADS[scene]
+    cx, cy = sum(p[0] for p in q) / 4, sum(p[1] for p in q) / 4
+    bw, bh = size[0], bottom - y
+    s = max(bw / photo.width, bh / photo.height)
+    photo = photo.resize((round(photo.width * s), round(photo.height * s)), Image.LANCZOS)
+    left = int(min(max(cx * s - bw / 2, 0), photo.width - bw))
+    top = int(min(max(cy * s - bh / 2, 0), photo.height - bh))
+    im.paste(photo.crop((left, top, left + bw, top + bh)), (0, y))
+    if footer:
+        d.rectangle((0, bottom, size[0], size[1]), fill=MOSS)
+        d.text((size[0] // 2, bottom + 50), footer, font=font(32, 600), fill="#ffffff", anchor="mm")
     return im

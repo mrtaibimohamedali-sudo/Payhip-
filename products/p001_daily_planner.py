@@ -172,23 +172,28 @@ def listing_images():
     """Payhip images (1000x1250) + 4 Pinterest pins (1000x1500) from the Letter color PDF."""
     import mockups as m
     pg = m.pages(OUT / "ADHD-Daily-Planner-Letter-Color.pdf")
+    hd = m.pages(OUT / "ADHD-Daily-Planner-Letter-Color.pdf", dpi=200)  # sharp pages for the photo mockups
     img = OUT / "images"
     img.mkdir(exist_ok=True)
+    for old in img.glob("*.png"):  # image names changed; drop stale ones
+        old.unlink()
+    PIN, FOOT = (1000, 1500), "Instant download  ·  Scattered to Sorted"
     shots = {
-        "1-cover": m.cover(pg[1], "ADHD Daily Planner Printable", "Undated · one calm page a day"),
-        "2-inside": m.inside(pg, ["Start here", "Daily page", "Routines", "Weekly reset", "Habit tracker"]),
-        "3-daily": m.closeup(pg[1], "The daily page: just 3 things"),
-        "4-formats": m.features([
+        "1-cover": m.scene_card("clipboard", hd[1], "ADHD Daily Planner Printable", "Undated · one calm page a day", m.SAGE),
+        "2-daily": m.scene_card("hand", hd[1], "Just 3 things a day", "Empty your head, pick your top 3, done."),
+        "3-ipad": m.scene_card("ipad", hd[1], "Print it or use it on your iPad", "GoodNotes · Notability · fillable PDF", m.LAV),
+        "4-routines": m.scene_card("fridge", hd[2], "Morning + evening routines", "Stick it on the fridge. Tick and go.", m.SAGE),
+        "5-inside": m.inside(pg, ["Start here", "Daily page", "Routines", "Weekly reset", "Habit tracker"]),
+        "6-formats": m.features([
             ("Undated", "Start any day. Skip days without guilt."),
             ("Print or iPad", "Letter + A4 PDFs. Works in GoodNotes and Notability. Fillable on a computer."),
             ("Color + low-ink", "A low-ink version for printing every day."),
             ("Made for busy brains", "Big boxes, calm colors, nothing tiny or busy."),
         ], "Print it or use it on your iPad", sheets=(pg[1], m.pages(OUT / "ADHD-Daily-Planner-Letter-Low-Ink.pdf")[1])),
-        "5-routines": m.closeup(pg[2], "Morning + evening routines", bg=m.SAGE),
-        "pin-1": m.pin(pg[1], "ADHD Daily Planner Printable", "One page a day. Undated.", m.SAGE),
-        "pin-2": m.pin(pg[1], "ADHD Planner for Adults", "Brain dump, top 3, done.", m.LAV, angle=-3),
-        "pin-3": m.pin(pg[2], "ADHD Morning Routine Checklist", "Plus evening routine tracker", m.CREAM),
-        "pin-4": m.pin(pg[4], "ADHD Habit Tracker Printable", "Part of the daily planner kit", m.SAGE, angle=3),
+        "pin-1": m.scene_card("clipboard", hd[1], "ADHD Daily Planner Printable", "One page a day. Undated.", m.SAGE, PIN, FOOT),
+        "pin-2": m.scene_card("hand", hd[1], "ADHD Planner for Adults", "Brain dump, top 3, done.", m.LAV, PIN, FOOT),
+        "pin-3": m.scene_card("fridge", hd[2], "ADHD Morning Routine Checklist", "Plus an evening routine tracker", m.CREAM, PIN, FOOT),
+        "pin-4": m.scene_card("pin-desk", hd[4], "ADHD Habit Tracker Printable", "Part of the daily planner kit", m.SAGE, PIN, FOOT),
     }
     for name, im in shots.items():
         im.save(img / f"{name}.png", optimize=True)
