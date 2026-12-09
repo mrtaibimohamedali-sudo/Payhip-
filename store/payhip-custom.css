@@ -1,0 +1,76 @@
+/* Scattered to Sorted: Payhip "Store Pages Custom CSS"
+   Paste ALL of this into: Store Builder > Change Store Style > Advanced > Store Pages Custom CSS
+   (delete the old CSS in that box first). No ">" selectors, Payhip refuses them.
+   Colors: ink #241f2b, moss #2f6b4f, moss-dark #1f4a36, sage #dce8de, marigold #f4b63f
+   shortcut: Payhip's class names aren't documented; these use the documented ones
+   (.btn, .custom-style-font-*, font-section-*) plus wide attribute matches.
+   If something looks off after publishing, send a screenshot and we adjust. */
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap');
+
+/* Lexend: a font designed to reduce visual stress and make reading easier */
+body, p, li, input, textarea, select, .custom-style-font-regular, div[class*='font-section-'] {
+  font-family: 'Lexend', system-ui, sans-serif !important;
+}
+h1, h2, h3, h4, .custom-style-font-heading {
+  font-family: 'Lexend', system-ui, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #241f2b;
+}
+body { color: #241f2b; }
+p, li { font-size: 17px; line-height: 1.65; }
+
+/* Readable line length on product descriptions */
+[class*='description'] p, [class*='description'] li { max-width: 68ch; }
+
+/* Buttons: moss green, soft "pressable" edge, gentle lift on hover */
+.btn, .custom-style-font-button, button[type='submit'], [class*='buy-button'], [class*='add-to-cart'] {
+  font-family: 'Lexend', system-ui, sans-serif !important;
+  font-weight: 600 !important;
+  border-radius: 14px !important;
+  min-height: 48px;
+  box-shadow: 0 4px 0 #1f4a36;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.btn:hover, button[type='submit']:hover, [class*='buy-button']:hover, [class*='add-to-cart']:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #1f4a36;
+}
+.btn:active, button[type='submit']:active { transform: translateY(2px); box-shadow: 0 2px 0 #1f4a36; }
+
+/* Clear keyboard focus (accessibility) */
+a:focus-visible, button:focus-visible, .btn:focus-visible, input:focus-visible {
+  outline: 3px solid #f4b63f !important;
+  outline-offset: 3px;
+}
+
+/* Product cards: rounded images, small lift on hover */
+.ap-ebook-title { font-weight: 600 !important; color: #241f2b !important; }
+[class*='product'] img, [class*='ebook'] img { border-radius: 18px; }
+[class*='product-item'], [class*='ebook-item'], [class*='grid-item'] { transition: transform .2s ease; }
+[class*='product-item']:hover, [class*='ebook-item']:hover, [class*='grid-item']:hover { transform: translateY(-4px); }
+
+/* Price as a marigold pill */
+.ap-ebook-price, [class*='product-price'] {
+  background: #f4b63f !important;
+  color: #241f2b !important;
+  font-weight: 700 !important;
+  border-radius: 999px !important;
+  padding: 4px 12px !important;
+  white-space: nowrap;
+}
+
+/* Inputs (newsletter, checkout email): big and easy to tap */
+input[type='email'], input[type='text'] {
+  font-size: 16px !important;
+  min-height: 48px;
+  border-radius: 12px !important;
+  border: 2px solid #241f2b !important;
+}
+
+/* Respect people who turn off motion */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
