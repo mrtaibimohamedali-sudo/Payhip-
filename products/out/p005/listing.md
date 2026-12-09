@@ -44,6 +44,10 @@ Buy → instant download → print at "Actual size" or import into your notes ap
 
 *This is a digital download. Nothing is shipped. Made by Scattered to Sorted. This is a planning tool, not medical advice.*
 
+## Marketplace
+- Category: Planners (or closest: Printables / Templates)
+- Tags: adhd planner, adhd printable, printable planner, undated planner, digital planner, adhd work planner, task breakdown, time blocking
+
 ## SEO fields (Product > Advanced / SEO, if shown)
 - **Page title (59):** ADHD Work Planner for Adults Printable, Daily Work Planner
 - **URL slug:** adhd-work-planner-for-adults-printable
