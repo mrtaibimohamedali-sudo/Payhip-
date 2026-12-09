@@ -43,16 +43,7 @@ Buy → instant download → print at "Actual size" or import into your notes ap
 
 ## SEO fields (Product > Advanced / SEO, if shown)
 - **Page title (55):** ADHD Budget Planner & Debt Payoff Tracker Printable PDF
-- **Meta description (151):** ADHD budget planner with four money buckets, bill tracker, debt payoff tracker and no-spend month. Undated, fillable PDF, Letter + A4, GoodNotes ready.
 - **URL slug:** adhd-budget-planner-printable
-
-## Image alt texts (if Payhip asks)
-1. ADHD monthly budget planner printable on a clipboard with four money buckets
-2. Debt payoff tracker printable with color-in progress blocks on a fridge
-3. Bill tracker printable on an iPad for GoodNotes
-4. 48-hour impulse buy list and subscription tracker printable with a pen
-5. The pages inside the ADHD budget planner printable
-6. ADHD budget planner in color and low-ink versions for print or iPad
 
 ---
 
