@@ -80,3 +80,7 @@ Evidence (research/seeds-p003.txt; Google Trends US numbers from today's earlier
 - Not picked: weekly planner and brain dump (overlap product #1), habit tracker (no seasonal peak), meal planner (flat, $2-6 prices).
 - Price: $9.99 list, in the store-wide 30% sale = $6.99.
 - Files: products/p003_money.py, products/out/p003/ (4 PDFs, zip, 6 listing images, 4 pins, listing.md), pins/adhd-budget-planner.json (10 pins, link to fill after launch).
+
+## Product #3 launched 2026-12-09
+https://payhip.com/b/bCAGT, $9.99 list, in the store-wide 30% sale = $6.99. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
+Pinterest (same board, via Windsor): pin-1 2026-12-09 https://www.pinterest.com/pin/286611963784583613/. Then 2 pins a day from pins/adhd-budget-planner.json (scheduled task, 14:41 + 23:41 New York).
