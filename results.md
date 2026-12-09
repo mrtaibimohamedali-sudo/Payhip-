@@ -1,0 +1,52 @@
+# Decisions and results log
+
+## 2026-12-09: Store niche = ADHD-friendly planners & trackers for adults
+Evidence (research/2026-12-09-niches.csv, Google Trends US, checked one keyword at a time):
+| keyword | score | rising now (last 4 wks vs 12 before) | coming 6 wks vs yearly avg (past years) |
+|---|---|---|---|
+| adhd planner for adults | 90 | 2.8x | 5.4x |
+| habit tracker printable | 90 | 5.0x | 2.5x |
+| debt payoff tracker | 90 | 2.5x | 5.9x |
+| meal planner printable | 85 | high | 1.4x |
+- #1 keyword overall, and the #2, #3 and #5 product types can all be made "ADHD-friendly": one coherent store with many future products.
+- Demand is structural, not a fad: US adults with diagnosed ADHD 7.7% (CDC, 2025); UK women aged 31-49 +694% (IQVIA). Core buyer = women 25-45 = Pinterest's core audience.
+- Price: ADHD planners sell at $15-18 on Etsy vs $1.50-6 for generic debt trackers. The ADHD angle lifts the price.
+- Competition: crowded at the top (one shop sells the same 205-page planner in many colors). Our angle: short, low-overwhelm, one-page-a-day tools, the opposite of 205 pages.
+- Timing: the January "new year, new me" peak starts now. Launch the first product within ~7 days.
+- Rule: no medical claims. Say "ADHD-friendly" / "designed for busy brains", never "treats" or "cures".
+
+## 2026-12-09: Product #1 = The One-Page ADHD Daily Planner (undated, printable + iPad)
+Evidence (research/2026-12-09-adhd-products.csv, Google Trends US, rechecked one keyword at a time):
+| keyword | rising now | coming 6 wks vs yearly avg |
+|---|---|---|
+| adhd daily planner | 3.1x | 12.4x (strongest January peak of all) |
+| adhd morning routine | 2.1x | 6.7x |
+| adhd weekly planner | 2.3x | 3.9x |
+| adhd brain dump | 6.5x | n/a |
+| adhd cleaning checklist | 20x (small base) | 2.0x |
+- Daily planner has the biggest peak starting right now and matches the store promise ("one page a day").
+- Supporting pages ride the other rising searches: brain dump, morning routine, weekly reset, habit tracker.
+- What buyers want (reviews): undated, fillable on iPad (GoodNotes), clear printing instructions, short.
+- Gap vs leaders: they sell 205-page planners; ours is one calm page a day.
+
+## Product #1 launched 2026-12-09
+https://payhip.com/b/WRrEd, launched at $7. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
+Pinterest (scatteredtosortedshop, board 286612032475065206 "ADHD Planner Printables", posted via Windsor): pin-1 2026-12-09, pins 2-4 scheduled one per day.
+
+## 2026-12-09: Product #2 = ADHD Cleaning Checklist & Schedule (undated home reset kit)
+Evidence (research/2026-12-09-p002.csv, Google Trends US, rechecked one keyword at a time):
+| keyword | rising now | coming 6 wks vs yearly avg |
+|---|---|---|
+| adhd cleaning checklist | 20x (small base) | 2.0x |
+| adhd cleaning schedule | 1.5x | 17.9x (biggest January peak in this run) |
+| debt payoff tracker | 2.5x | 5.7x |
+| adhd weekly planner | 2.1x | 3.9x |
+| adhd budget planner | 2.8x | no data |
+- Cleaning has both the fastest rise (checklist) and the biggest coming peak (schedule): the January home reset.
+- Pinterest Spring Trend Report 2026: "cleaning list by room step by step" +175%.
+- Etsy: single ADHD cleaning checklists $2-5, bundles $7-15. Many are long workbooks (33 pages, 380 cards); ours is 6 calm pages.
+- Not picked: debt payoff (not ADHD-specific, generic $1.50-6 prices), weekly planner (overlaps product #1's weekly reset), budget planner (no seasonal data).
+- Fits the store: same promise as #1 (short, low overwhelm), different need, so it cross-sells.
+
+## 2026-12-09: New pricing for all products
+Product #1 now $9.99 list, on sale at 30% off = $6.99. Product #2 launches the same way. Rule kept in CLAUDE.md.
