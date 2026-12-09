@@ -50,3 +50,8 @@ Evidence (research/2026-12-09-p002.csv, Google Trends US, rechecked one keyword 
 
 ## 2026-12-09: New pricing for all products
 Product #1 now $9.99 list, on sale at 30% off = $6.99. Product #2 launches the same way. Rule kept in CLAUDE.md.
+
+## 2026-12-09: Pricing is per product (correction)
+The user clarified: no fixed $9.99 / 30% for everything. Each product gets its own price and sale %.
+- Product #1: $9.99 list, 30% off = $6.99.
+- Product #2: $7.99 list, 25% off = $5.99 until 2027-01-31.

@@ -11,9 +11,10 @@ Never plan a list of future products. Choose each next product only when it is t
 5. After 3-7 days record views, clicks and sales in `results.md`, and use them in the next pick.
 
 ## Pricing rules (decided 2026-12-09)
-- Every product: list price $9.99, shown on sale at 30% off = $6.99 (Payhip: price 9.99 + a 30% coupon/sale).
-- Product #1 (daily planner) is already set this way. New products launch the same way.
-- Change these rules only when the user says so, and log every price change in `results.md`.
+- Each product gets its own price: pick it from competitor prices (Etsy/Payhip) and how much is inside. No fixed store price.
+- Each product also gets a launch sale %, picked per product (20-35% is the usual range). Use round sale prices ($5.99, $6.99).
+- Keep the sale honest: the list price must be a real price the product sells at when no sale runs, and the sale must end (put an end date on the Payhip coupon). A permanent "sale" from a price never charged counts as a fake discount under US FTC and EU rules.
+- Log every price and sale in `results.md`.
 
 ## Memory between chats
 - Every decision, rule or result the user tells you goes into this file (rules) or `results.md` (decisions, sales, stats) and gets committed, so the next chat knows it.
