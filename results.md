@@ -84,3 +84,6 @@ Evidence (research/seeds-p003.txt; Google Trends US numbers from today's earlier
 ## Product #3 launched 2026-12-09
 https://payhip.com/b/bCAGT, $9.99 list, in the store-wide 30% sale = $6.99. Record views/clicks/sales on 2026-12-12 and 2026-12-16.
 Pinterest (same board, via Windsor): pin-1 2026-12-09 https://www.pinterest.com/pin/286611963784583613/. Then 2 pins a day from pins/adhd-budget-planner.json (scheduled task, 14:41 + 23:41 New York).
+
+## 2026-12-09: Second traffic channel = Tumblr
+User created a Tumblr account. Windsor has no Tumblr connector, so posting will go through Tumblr's own API (v2) with a small script, using Tumblr's built-in queue. Blog setup and API app pending.
