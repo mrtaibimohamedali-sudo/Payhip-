@@ -10,6 +10,8 @@ Never plan a list of future products. Choose each next product only when it is t
 4. Launch on Payhip, then pins (1 account, 5-10 pins/day, max 2 pins of one link per day, a fresh image per pin).
 5. After 3-7 days record views, clicks and sales in `results.md`, and use them in the next pick.
 
+Rule (decided 2026-12-09): every next product must be better than the one before it: upgraded SEO (title, tags, description keywords), upgraded research and planning, upgraded design, content and pins. Before building, review the last product and its results, write down what will be better this time, and log that in `results.md`.
+
 ## Pricing rules (decided 2026-12-09)
 - Each product gets its own price: pick it from competitor prices (Etsy/Payhip) and how much is inside. No fixed store price.
 - One store-wide sale: 30% off ALL products, as one Payhip coupon/sale covering every product, with an end date. When it ends, start a new one for all products. New products get added to the running sale.
