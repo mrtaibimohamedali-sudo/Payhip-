@@ -14,6 +14,7 @@ import argparse, csv, math, os, statistics, string, sys, time
 from datetime import date, timedelta
 
 import requests
+from concurrent.futures import ThreadPoolExecutor
 
 BUYER_WORDS = ("printable", "template", "planner", "tracker", "checklist", "worksheet", "bundle",
                "editable", "canva", "svg", "png", "clipart", "kit", "journal", "workbook", "guide",
@@ -130,16 +131,18 @@ def main():
     if a.pinterest:
         seeds += pinterest_growing()
 
+    def safe_suggest(q):
+        try:
+            return google_suggest(q)
+        except Exception:
+            return []
+
     related = {}  # candidate -> its own suggestions (reused later as SEO keywords)
-    for seed in seeds:
-        print(f"expanding {seed!r}", file=sys.stderr)
-        for kw in expand(seed):
-            if kw not in related:
-                try:
-                    related[kw] = google_suggest(kw)
-                except Exception:
-                    related[kw] = []
-                time.sleep(0.3)
+    with ThreadPoolExecutor(6) as pool:  # 6 parallel lookups: ~6x faster, still gentle on Google
+        for seed in seeds:
+            print(f"expanding {seed!r}", file=sys.stderr)
+            new = [kw for kw in dict.fromkeys(expand(seed, suggest=safe_suggest)) if kw not in related]
+            related.update(zip(new, pool.map(safe_suggest, new)))
 
     def quick(kw):
         return len(related[kw]) + 5 * any(w in kw.lower() for w in BUYER_WORDS)
