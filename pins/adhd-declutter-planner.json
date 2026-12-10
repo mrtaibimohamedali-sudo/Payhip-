@@ -1,0 +1,171 @@
+{
+ "product": "ADHD Declutter Planner",
+ "link": "",
+ "board_id": "286612032475065206",
+ "account": "scatteredtosortedshop",
+ "note": "Post 2 pins a day, in order. After the last one, start again at 1. Never mention a sale or a price: pins stay up long after a sale ends.",
+ "images": {
+  "pin-1": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-1.png",
+  "pin-2": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-2.png",
+  "pin-3": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-3.png",
+  "pin-4": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-4.png",
+  "pin-5": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-5.png",
+  "pin-6": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-6.png",
+  "pin-7": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-7.png",
+  "pin-8": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-8.png",
+  "pin-9": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-9.png",
+  "pin-10": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-10.png",
+  "pin-11": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-11.png",
+  "pin-12": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-12.png",
+  "pin-13": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-13.png",
+  "pin-14": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/pin-14.png",
+  "1-cover": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/1-cover.png",
+  "2-flowchart": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/2-flowchart.png",
+  "3-ipad": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/3-ipad.png",
+  "4-rooms": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/4-rooms.png",
+  "5-inside": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/5-inside.png",
+  "6-formats": "https://raw.githubusercontent.com/mrtaibimohamedali-sudo/Payhip-/main/products/out/p008/images/6-formats.png"
+ },
+ "pins": [
+  {
+   "n": 1,
+   "image": "pin-1",
+   "title": "30 Day Declutter Challenge (ADHD Friendly)",
+   "description": "One small spot a day, 15 minutes max: junk drawer, lonely socks, old chargers. Tick it, done. Printable and undated. #30daydeclutterchallenge #declutter #adhd #decluttering #printables",
+   "alt": "30 day declutter challenge printable on a desk with 30 tick boxes"
+  },
+  {
+   "n": 2,
+   "image": "pin-2",
+   "title": "Decluttering Checklist by Room: Kitchen + Bathroom",
+   "description": "Counters, mugs, lids, expired food, old products, towels: tick each spot when it's done. #declutteringchecklist #declutter #kitchenorganization #adhd #printables",
+   "alt": "Hand holding a kitchen and bathroom decluttering checklist"
+  },
+  {
+   "n": 3,
+   "image": "pin-3",
+   "title": "Keep, Donate or Toss? A 10-Second Flowchart",
+   "description": "Stuck holding something? Answer 3 questions. Still unsure? Maybe box for 30 days. #declutteringtips #declutter #minimalism #adhd #printables",
+   "alt": "Keep donate or toss decluttering flowchart on an iPad"
+  },
+  {
+   "n": 4,
+   "image": "pin-4",
+   "title": "Closet Declutter Checklist",
+   "description": "Doesn't fit, not worn in a year, worn out, shoes, bags, hangers. What to let go, spot by spot. #closetdeclutter #declutter #capsulewardrobe #adhd #printables",
+   "alt": "Bedroom and closet decluttering checklist printable on a desk"
+  },
+  {
+   "n": 5,
+   "image": "pin-5",
+   "title": "Digital Declutter Checklist",
+   "description": "Phone photos, screenshots, apps, email newsletters, subscriptions you pay for. Declutter your phone in 15 minutes. #digitaldeclutter #declutter #adhd #productivity #printables",
+   "alt": "Hand holding a paper and digital decluttering checklist"
+  },
+  {
+   "n": 6,
+   "image": "pin-6",
+   "title": "New Year Declutter Challenge: 30 Days",
+   "description": "Start the year lighter: one small spot a day for 30 days, made for ADHD brains. #newyeardeclutter #declutterchallenge #newyear #adhd #printables",
+   "alt": "30 day declutter challenge printable on an iPad"
+  },
+  {
+   "n": 7,
+   "image": "pin-7",
+   "title": "Why Clutter Piles Up (ADHD)",
+   "description": "Piles grow where things have no home. Find the hotspot, give it a home, use the one-touch rule. #adhd #clutter #adhdtips #homeorganization #printables",
+   "alt": "Clutter hotspots printable on a desk"
+  },
+  {
+   "n": 8,
+   "image": "pin-8",
+   "title": "Can't Decide What to Let Go?",
+   "description": "Box it, date it. Not missed in 30 days? It goes. A Maybe box page plus a sentimental items section. #declutteringtips #letgo #minimalism #adhd #printables",
+   "alt": "Hand holding a printable maybe box tracker"
+  },
+  {
+   "n": 9,
+   "image": "pin-9",
+   "title": "How to Declutter with ADHD",
+   "description": "15-minute sessions with a timer, count the bags, stop when it rings. No weekend marathons. #adhdtips #declutter #adhd #cleaningmotivation #printables",
+   "alt": "15 minute declutter session log printable on an iPad"
+  },
+  {
+   "n": 10,
+   "image": "pin-10",
+   "title": "Kids Toy Declutter Checklist",
+   "description": "Broken toys, missing pieces, outgrown clothes, school papers, duplicates. Do it with the kids. #toydeclutter #declutter #momlife #playroom #printables",
+   "alt": "Living room and kids toys decluttering checklist on a desk"
+  },
+  {
+   "n": 11,
+   "image": "pin-11",
+   "title": "Donate and Sell Tracker",
+   "description": "Get it out of the house, not into the car trunk: drop-off ticks, sell-by dates and money made. #declutter #donate #sellyourstuff #adhd #printables",
+   "alt": "Hand holding a printable donate and sell tracker"
+  },
+  {
+   "n": 12,
+   "image": "pin-12",
+   "title": "Declutter Progress Map",
+   "description": "Color each room when it's done and watch your home get lighter. Before and after notes included. #declutter #progress #homeorganization #adhd #printables",
+   "alt": "Declutter progress map printable on an iPad"
+  },
+  {
+   "n": 13,
+   "image": "pin-13",
+   "title": "Kitchen Declutter Checklist",
+   "description": "Counters, expired food, mugs, lids, gadgets, under the sink, the junk drawer. 15 minutes a spot. #kitchendeclutter #declutteringchecklist #kitchen #adhd #printables",
+   "alt": "Kitchen decluttering checklist printable on a desk"
+  },
+  {
+   "n": 14,
+   "image": "pin-14",
+   "title": "Decluttering for Beginners",
+   "description": "Start with trash, finish with photos: easy wins first, sentimental last. A 30 day plan for overwhelmed brains. #declutteringforbeginners #declutter #adhd #minimalism #printables",
+   "alt": "Hand holding a 30 day declutter challenge printable"
+  },
+  {
+   "n": 15,
+   "image": "1-cover",
+   "title": "ADHD Declutter Planner Printable",
+   "description": "30 day declutter challenge, checklists for 8 rooms, a keep/donate/toss flowchart and a progress map. #adhdplanner #declutter #adhd #printables #undatedplanner",
+   "alt": "ADHD declutter planner printable on a desk"
+  },
+  {
+   "n": 16,
+   "image": "2-flowchart",
+   "title": "Keep, Donate or Toss Flowchart",
+   "description": "Decide in 10 seconds, not 5 minutes. Three questions for every item. #decluttering #declutteringtips #adhd #minimalism #printables",
+   "alt": "Hand writing on a keep donate toss flowchart"
+  },
+  {
+   "n": 17,
+   "image": "3-ipad",
+   "title": "Digital Declutter Planner for GoodNotes",
+   "description": "Use it in GoodNotes or Notability, fill it on a computer, or print it. #goodnotes #digitalplanner #declutter #ipadplanner #adhd",
+   "alt": "Kitchen and bathroom checklist open on an iPad"
+  },
+  {
+   "n": 18,
+   "image": "4-rooms",
+   "title": "8 Rooms, 64 Spots to Declutter",
+   "description": "Kitchen to closet to your phone: a decluttering checklist by room. #declutteringchecklist #declutter #homeorganization #adhd #printables",
+   "alt": "Hand holding a bedroom and closet decluttering checklist"
+  },
+  {
+   "n": 19,
+   "image": "5-inside",
+   "title": "What's Inside the ADHD Declutter Planner",
+   "description": "Flowchart, 30 day challenge and room checklists, plus sessions, Maybe box, donate/sell, hotspots and a progress map. #adhdplanner #declutter #printables #adhd #homeorganization",
+   "alt": "Six pages from the ADHD declutter planner"
+  },
+  {
+   "n": 20,
+   "image": "6-formats",
+   "title": "Declutter Planner Made for ADHD Brains",
+   "description": "15 minutes at a time, print or iPad, color + low-ink, no decision freeze. #adhd #declutter #printableplanner #adultadhd #printables",
+   "alt": "Features of the ADHD declutter planner: 15 minutes, print or iPad, low-ink"
+  }
+ ]
+}

@@ -203,3 +203,29 @@ What is better than #6:
 - Design: first product with pictures (33 Noto Color Emoji icons, Apache 2.0/OFL, so commercial use is fine), grey icons in the low-ink file, tappable stars in the fillable PDF.
 - Content: 11 pages vs 10, plus 40 cut-out cards.
 - Pins: 18 pins vs 16, 12 made as pins; every scene checked so no magnet or clip covers a page title.
+
+## 2026-12-10: Product #8 = ADHD Declutter Planner (30 day declutter challenge + checklist by room)
+Review of the last products (#6, #7, built today): no numbers yet. #8 goes back to adults, on the strongest January signal found so far.
+Evidence (fresh run, 29 new seeds: research/seeds-p008.txt -> research/2026-12-10-p008.csv):
+| keyword | score | rising now | coming 6 wks vs yearly avg |
+|---|---|---|---|
+| decluttering checklist | 90 | 61.25x | 5.17x |
+| meal prep planner | 90 | 11.75x | 4.0x |
+| adhd student planner | 71.7 | 1.5x | no data |
+| adhd journal | 65 | 0.47x | 1.65x |
+| adhd dopamine menu | 60 | 3.75x | none |
+| 30 day declutter challenge | 59.2 | 0.75x | 4.87x |
+- Decluttering is the January home reset: the biggest rise of any keyword in 3 runs, and "30 day declutter challenge" peaks almost 5x in January. Autocomplete long tails: "by room", "printable", "pdf", "checklist".
+- Etsy: ADHD declutter checklists / 30-day challenges $2-5, declutter planner bundles $7-12, workbooks to $19.
+- Not the same as #2 (cleaning: weekly, daily reset, deep clean): #8 is about deciding what goes and getting it out, no cleaning pages.
+- Not picked: meal prep planner (generic, adhd meal planner flat 0x), adhd student planner (no season data), journal and dopamine menu (weaker).
+- Price: $8.99 list, in the store-wide 30% sale = $6.29.
+- Files: products/p008_declutter.py, products/out/p008/ (4 PDFs, zip, 6 listing images, 14 pins, listing.md, description.html, download.html, kit.json), pins/adhd-declutter-planner.json (20 pins, link to fill after launch).
+- niche.py fix: Google Trends sometimes returns an empty table; that batch is now skipped instead of crashing the run.
+
+What is better than #7:
+- Research: 29 seeds (most yet), third fresh run today; pick backed by the largest momentum + season numbers so far.
+- SEO: title carries 4 exact autocomplete phrases incl. the "by room" long tail; tags carry 2 of them.
+- Design: a decision flowchart (new page type), room icons on checklists and the progress map.
+- Content: 12 pages vs 11, 64 room spots + 30 challenge days.
+- Pins: 20 pins vs 18, 14 made as pins, each on its own long tail (closet, kitchen, digital, toys, beginners, New Year).
