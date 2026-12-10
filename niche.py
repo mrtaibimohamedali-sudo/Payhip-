@@ -65,6 +65,9 @@ def trends(keywords):
                 time.sleep(60)
         else:
             continue
+        if not hasattr(df.index, "date"):  # Trends sometimes answers with an empty table: no data for this batch
+            print(f"  trends gave no data for {batch}", file=sys.stderr)
+            continue
         for kw in batch:
             if kw in df:
                 out[kw] = trend_signals(list(zip(df.index.date, df[kw].tolist())), date.today())
