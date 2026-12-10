@@ -153,3 +153,29 @@ Pinterest pin-1 posted 2026-12-09: #4 https://www.pinterest.com/pin/286611963784
 ## 2026-12-09: 2 pins + 2 Tumblr posts a day per product
 User rule. Pinterest already 2/day per product (5 scheduled tasks). Tumblr changed from "10 a day spread over products" to exactly 2 a day per live product (tumblr.py plan(), tested), still 5 runs a day. With 5 products: 10 pins + 10 Tumblr posts a day.
 Product #1 pin task recreated 2026-12-09 (same times 8:47 + 19:47 New York, same pin order), now reads main and only counts its own pins in the 5-hour double check.
+
+## 2026-12-10: User asked for 3 products today (#6, #7, #8), built one after the other
+User chose this over the one-at-a-time rule for today. Each still gets its own fresh research at its turn, and each must beat the one before it. None can use sales data yet (first stats 2026-12-12).
+
+## 2026-12-10: Product #6 = ADHD Habit Tracker (no-streak-shame habit system)
+Review of the last product (#5): launched 2026-12-09, no numbers yet (stats 2026-12-12).
+Evidence (fresh run today, 26 seeds: research/seeds-p006.txt -> research/2026-12-10-p006.csv; autocomplete + Google Trends US):
+| keyword | score | rising now | coming 6 wks vs yearly avg |
+|---|---|---|---|
+| habit tracker printable | 90 | 2.11x | 2.31x |
+| adhd habit tracker | 80 | 5.5x | no data |
+| adhd weekly planner | 70 | 2.0x | none |
+| adhd cleaning schedule | 70 | 3.75x | no data |
+| kids morning routine chart | 69.9 | 6.25x | 1.2x |
+| adhd brain dump | 60 | 5.0x | none |
+- Habit trackers peak in January (New Year habits) and the ADHD version is rising fastest of the ADHD terms (5.5x).
+- Etsy: ADHD habit trackers $1-2 single page, $3-5 small sets, $6.99 for a 50-page bundle, $14.97 full ADHD system. They are grids with streaks. Gap: nobody pairs a tracker with tiny/normal/stretch levels, a restart page and a reward menu.
+- Not picked now: kids morning routine chart (rising 6.25x but a new audience; still a candidate), adhd cleaning schedule (overlaps #2), adhd weekly planner (a page in #1), brain dump (no season).
+- Price: $7.99 list, in the store-wide 30% sale = $5.59.
+- Files: products/p006_habits.py, products/out/p006/ (4 PDFs, zip, 6 listing images, 10 pins, listing.md, description.html, download.html, kit.json), pins/adhd-habit-tracker.json (16 pins, link to fill after launch). New helper products/kit.py writes the pin file and the copy-kit section from kit.json.
+
+What is better than #5:
+- Research: 26 candidates (vs 22), Trends re-run after installing trendspy, Etsy price ladder for the pick.
+- SEO: title has 4 exact phrases (adhd habit tracker, habit tracker printable, monthly habit tracker, habit stacking template); tags carry 2 of them.
+- Content: 10 pages vs 9, with 3 tools competitors lack: 3-level boxes (tiny/normal/stretch), restart page, reward menu.
+- Pins: 16 pins vs 14, 10 made as pins (vs 8), each on its own phrase; pin 1 scene changed so nothing covers the page title.
