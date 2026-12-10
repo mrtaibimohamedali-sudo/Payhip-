@@ -179,3 +179,27 @@ What is better than #5:
 - SEO: title has 4 exact phrases (adhd habit tracker, habit tracker printable, monthly habit tracker, habit stacking template); tags carry 2 of them.
 - Content: 10 pages vs 9, with 3 tools competitors lack: 3-level boxes (tiny/normal/stretch), restart page, reward menu.
 - Pins: 16 pins vs 14, 10 made as pins (vs 8), each on its own phrase; pin 1 scene changed so nothing covers the page title.
+
+## 2026-12-10: Product #7 = ADHD Kids Routine Chart with Pictures (routines, chores, 40 cards)
+Review of the last product (#6, built today): no numbers yet. It is adult self-help like #1-#5, so #7 tests a second audience (parents of ADHD kids) with the same niche.
+Evidence (fresh run, 24 new seeds: research/seeds-p007.txt -> research/2026-12-10-p007.csv):
+| keyword | score | rising now | coming 6 wks vs yearly avg |
+|---|---|---|---|
+| kids chore chart printable | 77.8 | 5.25x | 1.11x |
+| grocery list printable | 77.6 | 2.44x | 1.1x |
+| kids morning routine chart | 70 | 3.5x | 1.2x |
+| adhd cleaning schedule | 70 | 7.0x | no data |
+| brain dump template | 65.8 | 1.75x | none |
+| valentines coloring pages printable | 65 | 0 | 2.17x |
+- Kids morning routine chart was in the top 5 of both today's runs (6.25x, then 3.5x) and kids chore chart is the new top score: January back-to-school routines. Autocomplete asks for "with pictures", "printable", "editable".
+- Etsy: single ADHD routine/chore charts $1.25-5.49, picture-card bundles $9.74-19.48, kids ADHD bundles $11.55. Gap: charts with pictures + cards + First/Then + reward + a parent page in one kit.
+- Not picked: grocery list (generic, cheap), adhd cleaning schedule (overlaps #2), valentines coloring pages (off-niche, falling now), brain dump (no season).
+- Price: $8.99 list, in the store-wide 30% sale = $6.29.
+- Files: products/p007_kids.py, products/out/p007/ (4 PDFs, zip, 6 listing images, 12 pins, listing.md, description.html, download.html, kit.json), pins/adhd-kids-routine-chart.json (18 pins, link to fill after launch).
+
+What is better than #6:
+- Research: second fresh run with new seeds, a candidate confirmed by two runs, and a new audience test.
+- SEO: title carries 4 exact autocomplete phrases incl. "with pictures" (the top autocomplete modifier).
+- Design: first product with pictures (33 Noto Color Emoji icons, Apache 2.0/OFL, so commercial use is fine), grey icons in the low-ink file, tappable stars in the fillable PDF.
+- Content: 11 pages vs 10, plus 40 cut-out cards.
+- Pins: 18 pins vs 16, 12 made as pins; every scene checked so no magnet or clip covers a page title.
