@@ -235,3 +235,14 @@ What is better than #7:
 - Same window, other links on the account: daily planner WRrEd 20 impressions, cleaning FH7ax 15, work planner O4Z0b 10, goal planner E1mRQ 8. Zero outbound clicks on every pin.
 - Read: a brand-new account with 0 followers, so pins are still unseen. Too early to judge any product.
 - Payhip views/sales for product #3: waiting for the user's screenshot.
+
+## 2026-12-12: Stats day, Pinterest (Windsor, pins created Dec 9-12, all pins of each link)
+| product | link | impressions | pin clicks | outbound clicks | saves |
+|---|---|---|---|---|---|
+| #1 Daily planner | WRrEd | 20 | 1 | 0 | 0 |
+| #2 Cleaning checklist | FH7ax | 15 | 0 | 0 | 0 |
+| #3 Budget planner | bCAGT | 9 | 0 | 0 | 0 |
+| #4 Goal planner | E1mRQ | 8 | 0 | 0 | 0 |
+| #5 Work planner | O4Z0b | 10 | 0 | 0 | 0 |
+- Very early: a new account, 3 days, 62 impressions total, no outbound clicks yet. Payhip views/sales still to come from the user.
+- 7 scheduled pins were missed (Dec 9-12) because the post step waited on a permission prompt nobody answered.
