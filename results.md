@@ -229,3 +229,11 @@ What is better than #7:
 - Design: a decision flowchart (new page type), room icons on checklists and the progress map.
 - Content: 12 pages vs 11, 64 room spots + 30 challenge days.
 - Pins: 20 pins vs 18, 14 made as pins, each on its own long tail (closet, kitchen, digital, toys, beginners, New Year).
+
+## 2026-12-12: Pinterest after 3 days (Windsor, Dec 9-12)
+| product | pin impressions | saves | outbound clicks |
+|---|---|---|---|
+| #1 daily planner (WRrEd) | 20 | 0 | 0 (1 pin click) |
+| #2 cleaning checklist (FH7ax) | 15 | 0 | 0 |
+- Normal for a brand-new account: Pinterest takes weeks to rank new pins. Keep posting; judge pins at ~30 days.
+- Payhip views/sales: waiting for the user's screenshot.
