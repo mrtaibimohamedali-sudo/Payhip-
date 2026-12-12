@@ -229,3 +229,9 @@ What is better than #7:
 - Design: a decision flowchart (new page type), room icons on checklists and the progress map.
 - Content: 12 pages vs 11, 64 room spots + 30 challenge days.
 - Pins: 20 pins vs 18, 14 made as pins, each on its own long tail (closet, kitchen, digital, toys, beginners, New Year).
+
+## 2026-12-12: Product #3 stats, day 3 (Pinterest, via Windsor, 2026-12-09 to 12-12)
+- ADHD Budget Planner (bCAGT): 7 pins, 9 impressions, 0 outbound clicks, 0 saves. Best pin: "ADHD Budget Planner Printable – Four Buckets" (5 impressions).
+- Same window, other links on the account: daily planner WRrEd 20 impressions, cleaning FH7ax 15, work planner O4Z0b 10, goal planner E1mRQ 8. Zero outbound clicks on every pin.
+- Read: a brand-new account with 0 followers, so pins are still unseen. Too early to judge any product.
+- Payhip views/sales for product #3: waiting for the user's screenshot.
